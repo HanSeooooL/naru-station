@@ -1,8 +1,8 @@
 # 나루역 · Naru Station
 
-[35초 시험 방송](https://naru-station.nothinonthere.chatgpt.site/obs-ko) · [무료판 ZIP 받기](https://github.com/HanSeooooL/naru-station/archive/refs/heads/main.zip) · [웹에서 열기](https://naru-station.nothinonthere.chatgpt.site/ko) · [English](#english)
+[무료판 ZIP 받기](https://github.com/HanSeooooL/naru-station/archive/refs/heads/main.zip) · [35초 OBS 시험](https://naru-station.nothinonthere.chatgpt.site/obs-ko) · [유튜브 사용법](https://youtu.be/N57Y7SUGaA4) · [웹에서 열기](https://naru-station.nothinonthere.chatgpt.site/ko) · [English](#english)
 
-공부 영상의 챕터를 붙여 넣고, 지금 보는 시각을 입력하면 해당 구간부터 타이머가 시작됩니다. 아래 예시에서 `22:00`으로 이동하면 휴식이 3분 남고, `25:00`부터 40분 동안 초안을 작성합니다.
+OBS 브라우저 소스 하나로 공부할 때는 시계만, 쉴 때는 기차역을 띄웁니다. 공부 영상을 따라갈 때는 챕터를 붙여 넣고 현재 재생 위치를 입력하세요. 아래 예시에서 `22:00`으로 이동하면 휴식이 3분 남고, `25:00`부터 40분 동안 초안을 작성합니다.
 
 ![22분 지점에서 휴식 3분이 남은 한국어판 화면](preview/ko.png)
 
@@ -34,13 +34,23 @@
 
 무료판은 브라우저에서 내 시간표를 쓸 수 있습니다. OBS로 저장하는 일정은 25분·5분·25분으로 고정됩니다. 별도 구매 없이 본인 채널의 수익화 방송에도 사용할 수 있습니다. [이용 범위](LICENSE.md)
 
-내 시간표로 OBS 파일과 시청자용 링크를 만들려면 [두 화면을 함께 체험](https://naru-station.nothinonthere.chatgpt.site/demo-ko)하거나 [Pro 기능을 확인](https://175800751603.gumroad.com/l/naru-station-pro)하세요. Pro는 5달러 일회 구매입니다.
+### 휴식 중간을 2초 잘랐을 때
+
+[원본과 편집본을 같은 재생 위치에서 비교하세요.](https://naru-station.nothinonthere.chatgpt.site/obs-ko#replay) 직접 OBS로 녹화한 사례입니다. 양쪽 모두 휴식은 10초에 시작합니다. 다음 집중은 22초에서 20초로 당겨집니다.
+
+[![원본은 20초에 휴식 2초 남음, 편집본은 두 번째 집중 13초 남음](preview/cut-ko.jpg)](https://naru-station.nothinonthere.chatgpt.site/obs-ko#replay)
+
+무료 편집기에 [원본 시간표](Examples/35s-KO.txt)와 [편집 후 시간표](Examples/33s-KO.txt)를 차례로 붙여 넣고 각각 `00:20`에서 시작하세요. 시간을 바꾸려면 먼저 처음으로 되돌리세요. 이 저장소에는 비교용 시간표가 들어 있습니다.
+
+[나루역 Pro](https://175800751603.gumroad.com/l/naru-station-pro)는 5달러 일회 구매입니다. 내 시간표로 OBS 파일과 [시청자용 링크](https://naru-station.nothinonthere.chatgpt.site/demo-ko)를 만들 수 있습니다. 함께 제공하는 [Replay 사용법](https://youtu.be/N57Y7SUGaA4?t=116)에서는 편집을 끝낸 MP4에서 나루역 전광판을 읽어 유튜브 챕터 시각을 다시 찾습니다.
+
+Replay는 나루역 자동 전환 또는 역 전체가 화면에 가득 보이는 16:9 H.264 MP4용입니다. 다른 타이머와 잘린 전광판은 지원하지 않습니다. 짧은 전환은 확인하세요. 컷 이전에 영상에 찍힌 숫자는 새 시간표와 다를 수 있습니다. 기존 링크는 그대로 유지됩니다.
 
 ---
 
 ## English
 
-[Open the free timer](https://naru-station.nothinonthere.chatgpt.site/) · [Download ZIP](https://github.com/HanSeooooL/naru-station/archive/refs/heads/main.zip) · [35-second OBS test](https://naru-station.nothinonthere.chatgpt.site/obs)
+[Download ZIP](https://github.com/HanSeooooL/naru-station/archive/refs/heads/main.zip) · [Open the free timer](https://naru-station.nothinonthere.chatgpt.site/) · [35-second OBS test](https://naru-station.nothinonthere.chatgpt.site/obs) · [YouTube tutorial with English CC](https://youtu.be/N57Y7SUGaA4)
 
 **Follow uneven study blocks.** Unzip the download, open `Naru-Station-Free.html` in desktop Chrome and paste [the example](Examples/Chapters-EN.txt) into **Paste chapters**. Enter `22:00` as the video time and start from there. The break has three minutes left. The next focus block lasts 40 minutes. Enter a new position after seeking or watching an ad. If the list has no end marker, enter the end time separately. Review the phases before you start.
 
@@ -54,6 +64,14 @@
 
 The downloaded files work offline. All four local sources are ready to use on your own monetized channels under the [usage terms](LICENSE.md). The editor accepts custom chapters for browser playback. The free OBS export uses the fixed 55-minute plan.
 
-[Try both screens together](https://naru-station.nothinonthere.chatgpt.site/demo) to see how a viewer can join late. Custom OBS schedules and viewer links are in [Naru Station Pro](https://175800751603.gumroad.com/l/naru-station-pro), a separate $5 one-time purchase.
+### What changes after a two-second cut?
+
+[Compare both clocks at 00:20](https://naru-station.nothinonthere.chatgpt.site/obs#replay) in the recording from the tutorial. The break starts at 00:10 in both versions. Cutting two seconds from the middle of that break moves the next focus block from 00:22 to 00:20.
+
+[![At 00:20 the original is on break and the edit has started the next focus block](preview/cut-en.jpg)](https://naru-station.nothinonthere.chatgpt.site/obs#replay)
+
+Try the [original](Examples/35s-EN.txt) and [edited](Examples/33s-EN.txt) timetables in the free editor. Paste one at a time, enter `00:20` and press **Start here**. Reset between tests. The free download includes both sample timetables.
+
+[Naru Station Pro](https://175800751603.gumroad.com/l/naru-station-pro) is a separate $5 one-time purchase. It exports custom schedules and [viewer links](https://naru-station.nothinonthere.chatgpt.site/demo). The included [Replay tool](https://youtu.be/N57Y7SUGaA4?t=116) reads the sign in your finished edit to find chapter starts. Use a full-frame 16:9 H.264 MP4 showing Naru in Auto switch or Station mode. Other clocks and cropped signs are unsupported. Check short transitions. Digits already recorded before a cut may differ from the new countdown. Existing links stay unchanged.
 
 Independent project. Code and procedural pixel art were made with AI assistance. 나루역은 독립 프로젝트이며 코드와 픽셀 그림 제작에 AI를 사용했습니다.

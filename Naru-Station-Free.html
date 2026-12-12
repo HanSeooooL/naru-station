@@ -95,7 +95,7 @@ dialog{background:var(--paper);color:inherit;border:none;border-radius:13px;widt
 @media(max-width:395px){.fields label:first-child small{display:none}}
 .range output{white-space:nowrap;flex-shrink:0}.range input{width:0;flex:1}
 </style>
-<body>
+<style>#editExample,#viewExample{display:flex;justify-content:flex-start;align-items:center;gap:5px;width:fit-content;margin:3px 0 6px}#viewExample{margin-bottom:10px}</style><body>
 <header><div class="wrapper head">
   <div class="identity"><svg xmlns="http://www.w3.org/2000/svg" class="logo" width="36" height="36" aria-hidden="true" viewBox="0 0 36 36"><rect width="36" height="36" rx="9" fill="#104f42"/><path d="M10 24 7 31h3l1-2h14l1 2h3l-3-7z" fill="#ffb654"/><path fill="#104f42" d="m13 24-1 3h12l-1-3z"/><rect x="7" y="5" width="22" height="20" rx="6" fill="#fff6db"/><rect x="10" y="11" width="16" height="7" rx="1.6" fill="#104f42"/><path d="M17 11h2v7h-2z" fill="#fff6db"/><path d="M14 7h8v2h-8zM10 20h4v2h-4zM22 20h4v2h-4z" fill="#d85021"/></svg><h1 data-i="Naru Station|나루역"></h1><span class="ver">Free</span></div>
   <nav><button class="link" id="help"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.8 2.8 0 0 1 5.5.2c0 2.7-2.8 2.8-2.8 4.5M12 17h.01"/></svg><span data-i="How to use|사용법"></span></button>
@@ -209,8 +209,8 @@ dialog{background:var(--paper);color:inherit;border:none;border-radius:13px;widt
 
   <div class="upgrade">
    <h3 data-i="Naru Station Pro|나루역 Pro"></h3>
-   <p data-i="Turn your chapters into an OBS overlay and a matching viewer timer. Share one link for the live session and replays.|내 챕터로 OBS 화면과 시청자 타이머를 만드세요. 링크 하나로 생방송과 다시보기에 참여할 수 있습니다."></p>
-   <a id="viewExample" class="link" rel="noopener noreferrer" href="https://naru-station.nothinonthere.chatgpt.site/demo.html" target="_blank"><span data-i="Test both screens · 35s|방송과 시청자 화면 체험 · 35초">Test both screens · 35s</span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+   <p data-i="Make an OBS file and a viewer link from your schedule. After editing, Replay finds chapter starts from the clock in your Naru recording.|내 일정으로 OBS 파일과 시청자 링크를 만드세요. 편집한 뒤에는 Replay가 녹화된 나루역 시계에서 챕터 시작 시각을 찾아줍니다.">Make an OBS file and a viewer link from your schedule. After editing, Replay finds chapter starts from the clock in your Naru recording.</p>
+   <a id="editExample" class="link" target="_blank" rel="noopener noreferrer" href="https://naru-station.nothinonthere.chatgpt.site/obs#replay"><span data-i="Compare a 2s cut at 00:20|휴식 2초를 자른 편집본 비교">Compare a 2s cut at 00:20</span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a><a id="viewExample" class="link" rel="noopener noreferrer" href="https://naru-station.nothinonthere.chatgpt.site/demo.html" target="_blank"><span data-i="Test both screens · 35s|방송과 시청자 화면 체험 · 35초">Test both screens · 35s</span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
    <a href="https://175800751603.gumroad.com/l/naru-station-pro" target="_blank" rel="noreferrer noopener" class="purchase"><span data-i="Get Pro · $5 once|Pro 구매 · 일회 결제 $5"></span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
   </div>
 
@@ -1056,7 +1056,7 @@ const message=(el,key)=>el.dataset[key].split('|')[ko?1:0];
 function localize(){
  if($("viewExample"))$("viewExample").href=baseURL+(ko?"demo-ko.html":"demo.html"); document.documentElement.lang=ko?'ko':'en';
  document.title=pro?t('Naru Station Pro','나루역 Pro'):t('Study timer from YouTube chapters · Naru Station','유튜브 챕터로 맞추는 공부 타이머 · 나루역');
- all('[data-i]').forEach(el=>el.textContent=message(el,'i'));
+ if($('editExample'))$('editExample').href=baseURL+(ko?'obs-ko':'obs')+'#replay';all('[data-i]').forEach(el=>el.textContent=message(el,'i'));
  all('[data-tip]').forEach(el=>{el.title=message(el,'tip');el.setAttribute('aria-label',el.title)});
  all('[data-ph]').forEach(el=>el.placeholder=message(el,'ph'));
  $('input').placeholder=example();$('theatre').setAttribute('aria-label',t('Toggle timer with click or Space','클릭 또는 스페이스바로 타이머 시작 또는 정지'));
