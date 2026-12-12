@@ -4,7 +4,11 @@
 
 OBS 브라우저 소스 하나로 공부할 때는 책상 위에 시계를, 쉴 때는 기차역을 띄웁니다. 시청자는 영상의 챕터를 붙여 넣고 현재 재생 위치에 맞춰 공부할 수 있습니다.
 
-**편집한 뒤 챕터가 얼마나 옮겨졌을까요?** 무료판 ZIP을 풀고 데스크톱 Chrome에서 `Naru-35s-Check.html`을 열어 **예시 검사**를 누르세요. 휴식 중간을 2초 자른 실제 OBS 녹화본에서 두 번째 집중이 `00:22`에서 `00:20`으로 이동합니다. 결과를 누르면 해당 장면으로 갑니다. 예시는 파일에 들어 있어 인터넷 연결과 OBS 설치 없이도 확인할 수 있습니다.
+**[다운로드 없이 예시 MP4 검사하기](https://naru-station.nothinonthere.chatgpt.site/obs-ko#scan)** · 원본과 휴식을 2초 또는 4초 잘라낸 OBS 녹화본 중 하나를 고르세요. 브라우저가 전광판을 읽어 다음 집중 시작을 찾습니다. 세 영상을 차례로 검사하면 `00:22`, `00:20`, `00:18`로 바뀝니다. 결과를 누르면 그 장면이 열립니다.
+
+**시계에는 8초가 남았는데 왜 6초 뒤에 집중이 시작될까요?** ‘2초 삭제’에서 **00:14부터 재생**을 누르세요. 15초에 휴식 일부가 잘려 시계가 건너뜁니다. **시청자 시계로 00:14 열기**를 누르면 실제 남은 6초를 볼 수 있습니다. 구간 이름은 원래 일정에서 가져왔고 시청자 링크는 같은 파일을 Pro로 검사해 미리 만들었습니다.
+
+오프라인에서는 무료 ZIP을 풀고 데스크톱 Chrome에서 `Naru-35s-Check.html`을 열어 **예시 검사**를 누르세요. 2초 편집본이 들어 있어 OBS 설치 없이도 확인할 수 있습니다.
 
 ![22분 지점에서 휴식 3분이 남은 한국어판 화면](preview/ko.png)
 
@@ -52,7 +56,9 @@ OBS 브라우저 소스 하나로 공부할 때는 책상 위에 시계를, 쉴 
 
 [나루역 Pro](https://175800751603.gumroad.com/l/naru-station-pro?utm_campaign=naru&utm_medium=free&utm_source=github)는 5달러 일회 구매입니다. 내 시간표로 OBS 파일과 [시청자용 링크](https://naru-station.nothinonthere.chatgpt.site/demo-ko)를 만들 수 있습니다. 함께 제공하는 [Replay 사용법](https://youtu.be/N57Y7SUGaA4?t=116)에서는 편집을 끝낸 MP4에서 나루역 전광판을 읽어 유튜브 챕터 시각을 다시 찾습니다.
 
-Replay는 나루역 자동 전환 또는 역 전체가 화면에 가득 보이는 16:9 H.264 MP4용입니다. 다른 타이머와 잘린 전광판은 지원하지 않습니다. 짧은 전환은 확인하세요. 컷 이전에 영상에 찍힌 숫자는 새 시간표와 다를 수 있습니다. 기존 링크는 그대로 유지됩니다.
+[55분 녹화 실험](https://naru-station.nothinonthere.chatgpt.site/obs-ko#longrun)에서는 첫 휴식을 37초 줄여 두 번째 집중이 `21:30`에서 `20:53`으로 당겨졌습니다. 그 뒤 73초를 더 덜어내 전체 일정은 `53:10`에 끝났습니다. Replay 1.1은 같은 구간 안에서 2초 이상 건너뛴 흔적을 확인하면 새 시청자 링크에 반영합니다. 예전에 공유한 링크는 그대로 유지됩니다.
+
+나루역 ‘자동 전환’이나 ‘역 전체’로 녹화한 16:9 H.264 MP4가 필요합니다. 다른 타이머, 잘린 전광판과 ‘시계만’ 모드는 지원하지 않습니다. 짧은 전환이나 연달아 편집한 부분은 놓칠 수 있으니 편집본에서 직접 확인하세요. 광고나 탐색 후에는 재생 위치를 다시 맞추세요.
 
 ---
 
@@ -60,7 +66,11 @@ Replay는 나루역 자동 전환 또는 역 전체가 화면에 가득 보이�
 
 [Download ZIP](https://github.com/HanSeooooL/naru-station/archive/refs/heads/main.zip) · [Open the free timer](https://naru-station.nothinonthere.chatgpt.site/) · [35-second OBS test](https://naru-station.nothinonthere.chatgpt.site/obs) · [YouTube tutorial with English CC](https://youtu.be/N57Y7SUGaA4)
 
-**Check the cut in a real OBS clip.** Unzip the free download, open `Naru-35s-Check.html` in desktop Chrome and click **Scan example**. Removing two seconds from a break moves the next focus block from `00:22` to `00:20`. Click a row to see the frame. The clip is included, so the example works offline without OBS.
+**[Scan an actual OBS recording in your browser](https://naru-station.nothinonthere.chatgpt.site/obs#scan)** · Choose the original or cut two or four seconds from the break. The scanner reads the sign in each MP4. The next focus block moves from `00:22` to `00:20` to `00:18`. Click a row to see the frame.
+
+**Why does an eight-second countdown end in six seconds?** Choose **Cut 2s** and **Play from 00:14**. Watch the clock jump at the cut. Then **Open viewer clock at 00:14** to see the six seconds actually left. Labels come from the schedule. Pro generated the sample viewer links in advance from these same recordings.
+
+To check a clip offline, unzip the free download, open `Naru-35s-Check.html` in desktop Chrome and click **Scan example**. The two-second edit is included. You can try it without installing OBS.
 
 **Follow uneven study blocks.** Unzip the download, open `Naru-Station-Free.html` in desktop Chrome and paste [the example](Examples/Chapters-EN.txt) into **Paste chapters**. Enter `22:00` as the video time and start from there. The break has three minutes left. The next focus block lasts 40 minutes. Enter a new position after seeking or watching an ad. If the list has no end marker, enter the end time separately. Review the phases before you start.
 
@@ -88,6 +98,10 @@ Very short blocks or a covered clock can be missed. Times are rounded to the nea
 
 Try the [original](Examples/35s-EN.txt) and [edited](Examples/33s-EN.txt) timetables in the free editor. Paste one at a time, enter `00:20` and press **Start here**. Reset between tests. The free download includes both sample timetables.
 
-[Naru Station Pro](https://175800751603.gumroad.com/l/naru-station-pro?utm_campaign=naru&utm_medium=free&utm_source=github) is a separate $5 one-time purchase. It exports custom schedules and [viewer links](https://naru-station.nothinonthere.chatgpt.site/demo). The included [Replay tool](https://youtu.be/N57Y7SUGaA4?t=116) reads the sign in your finished edit to find chapter starts. Use a full-frame 16:9 H.264 MP4 showing Naru in Auto switch or Station mode. Other clocks and cropped signs are unsupported. Check short transitions. Digits already recorded before a cut may differ from the new countdown. Existing links stay unchanged.
+[Naru Station Pro](https://175800751603.gumroad.com/l/naru-station-pro?utm_campaign=naru&utm_medium=free&utm_source=github) is a separate $5 one-time purchase. It exports custom schedules and [viewer links](https://naru-station.nothinonthere.chatgpt.site/demo). The included [Replay tool](https://youtu.be/N57Y7SUGaA4?t=116) reads the sign in your finished edit to find chapter starts.
+
+In a [55-minute recording test](https://naru-station.nothinonthere.chatgpt.site/obs#longrun), trimming 37 seconds from the first break moved the second focus block from `21:30` to `20:53`. A later 73-second cut brought the end time to `53:10`. When Replay 1.1 can verify a jump of at least two seconds within a block, it accounts for that jump in new viewer links. Links you already shared stay unchanged.
+
+Use a full-frame 16:9 H.264 MP4 recorded with Naru in Auto switch or Station mode. Other clocks, cropped signs and Clock only mode are unsupported. Check short blocks and closely spaced edits manually. Reset the viewer position after ads or seeks.
 
 Independent project. Code and procedural pixel art were made with AI assistance. 나루역은 독립 프로젝트이며 코드와 픽셀 그림 제작에 AI를 사용했습니다.
