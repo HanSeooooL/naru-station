@@ -42,7 +42,7 @@ OBS 브라우저 소스 하나로 공부할 때는 시계만, 쉴 때는 기차�
 
 무료 편집기에 [원본 시간표](Examples/35s-KO.txt)와 [편집 후 시간표](Examples/33s-KO.txt)를 차례로 붙여 넣고 각각 `00:20`에서 시작하세요. 시간을 바꾸려면 먼저 처음으로 되돌리세요. 이 저장소에는 비교용 시간표가 들어 있습니다.
 
-[나루역 Pro](https://175800751603.gumroad.com/l/naru-station-pro)는 5달러 일회 구매입니다. 내 시간표로 OBS 파일과 [시청자용 링크](https://naru-station.nothinonthere.chatgpt.site/demo-ko)를 만들 수 있습니다. 함께 제공하는 [Replay 사용법](https://youtu.be/N57Y7SUGaA4?t=116)에서는 편집을 끝낸 MP4에서 나루역 전광판을 읽어 유튜브 챕터 시각을 다시 찾습니다.
+[나루역 Pro](https://175800751603.gumroad.com/l/naru-station-pro?utm_campaign=naru&utm_medium=free&utm_source=github)는 5달러 일회 구매입니다. 내 시간표로 OBS 파일과 [시청자용 링크](https://naru-station.nothinonthere.chatgpt.site/demo-ko)를 만들 수 있습니다. 함께 제공하는 [Replay 사용법](https://youtu.be/N57Y7SUGaA4?t=116)에서는 편집을 끝낸 MP4에서 나루역 전광판을 읽어 유튜브 챕터 시각을 다시 찾습니다.
 
 Replay는 나루역 자동 전환 또는 역 전체가 화면에 가득 보이는 16:9 H.264 MP4용입니다. 다른 타이머와 잘린 전광판은 지원하지 않습니다. 짧은 전환은 확인하세요. 컷 이전에 영상에 찍힌 숫자는 새 시간표와 다를 수 있습니다. 기존 링크는 그대로 유지됩니다.
 
@@ -72,6 +72,6 @@ The downloaded files work offline. All four local sources are ready to use on yo
 
 Try the [original](Examples/35s-EN.txt) and [edited](Examples/33s-EN.txt) timetables in the free editor. Paste one at a time, enter `00:20` and press **Start here**. Reset between tests. The free download includes both sample timetables.
 
-[Naru Station Pro](https://175800751603.gumroad.com/l/naru-station-pro) is a separate $5 one-time purchase. It exports custom schedules and [viewer links](https://naru-station.nothinonthere.chatgpt.site/demo). The included [Replay tool](https://youtu.be/N57Y7SUGaA4?t=116) reads the sign in your finished edit to find chapter starts. Use a full-frame 16:9 H.264 MP4 showing Naru in Auto switch or Station mode. Other clocks and cropped signs are unsupported. Check short transitions. Digits already recorded before a cut may differ from the new countdown. Existing links stay unchanged.
+[Naru Station Pro](https://175800751603.gumroad.com/l/naru-station-pro?utm_campaign=naru&utm_medium=free&utm_source=github) is a separate $5 one-time purchase. It exports custom schedules and [viewer links](https://naru-station.nothinonthere.chatgpt.site/demo). The included [Replay tool](https://youtu.be/N57Y7SUGaA4?t=116) reads the sign in your finished edit to find chapter starts. Use a full-frame 16:9 H.264 MP4 showing Naru in Auto switch or Station mode. Other clocks and cropped signs are unsupported. Check short transitions. Digits already recorded before a cut may differ from the new countdown. Existing links stay unchanged.
 
 Independent project. Code and procedural pixel art were made with AI assistance. 나루역은 독립 프로젝트이며 코드와 픽셀 그림 제작에 AI를 사용했습니다.
